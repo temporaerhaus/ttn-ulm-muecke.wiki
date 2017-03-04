@@ -1,3 +1,6 @@
+Im Rohformat die Mail von Rajko/Luftdaten.info:
+
+
 Der zu postende JSON-String für den SDS011 sollte so aussehen:
 {"software_version": "NRZ-2016-047", "sensordatavalues":[{"value_type":"P1","value":"66.04"},{"value_type":"P2","value":"53.32"}]}
 
